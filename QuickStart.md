@@ -1,5 +1,10 @@
 # QuickStart
 
+**Required**
+* https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes-preview    Visual Studio 2019
+* https://www.docker.com/products/docker-desktop Docker Desktop
+
+**Build and Start the Shop**
 1) Install tye
 `dotnet tool install -g Microsoft.Tye --version "0.4.0-alpha.20371.1"`
 
