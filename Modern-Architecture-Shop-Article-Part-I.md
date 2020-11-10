@@ -1,4 +1,4 @@
-<img src="./docs/Modern_Architecture_Shop_Architectural_view_1.png" width="800"> 
+<img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/Modern_Architecture_Shop_Architectural_view_1.png" width="800"> 
 
 Modern Architecture Shop is a clean-lightweight.NET microservices application, showcasing the use of [Dapr](https://dapr.io/) to build microservices-based applications. It is a simple online shop with all the core components that make up such a system, for example, a frontend for users authentication, product catalog, and basket and payment
 processing, etc.
@@ -12,14 +12,14 @@ All APIs are REST & HTTP & gRPC based.
 
 **Tech Stacks**
 
-<img src="./docs/images/logos/media/image3.png" width="50"> <img src="./docs/images/logos/media/image1.png" width="50">  <img src="./docs/images/logos/media/image4.png" width="50"> <img src="./docs/images/logos/media/image5.png" width="50"> <img src="./docs/images/logos/media/image6.png" width="50"> <img src="./docs/images/logos/media/image7.png" width="50"> <img src="./docs/images/logos/media/image8.png" width="50"> <img src="./docs/images/logos/media/image9.jpeg" width="50"> <img src="./docs/images/logos/media/image10.png" width="50">
+<img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/logos/media/image3.png" width="50"> <img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/logos/media/image1.png" width="50">  <img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/logos/media/image4.png" width="50"> <img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/logos/media/image5.png" width="50"> <img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/logos/media/image6.png" width="50"> <img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/logos/media/image7.png" width="50"> <img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/logos/media/image8.png" width="50"> <img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/logos/media/image9.jpeg" width="50"> <img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/logos/media/image10.png" width="50">
 
 Demo
 ----
 
-<img src="./docs/images/readme/media/image1.png" width="600"> 
-<img src="./docs/images/readme/media/image2.png" width="600"> 
-<img src="./docs/images/readme/media/image3.png" width="600"> 
+<img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/readme/media/image1.png" width="600"> 
+<img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/readme/media/image2.png" width="600"> 
+<img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/readme/media/image3.png" width="600"> 
 
 
 
@@ -120,7 +120,7 @@ Clean Architecture is the key to Loosely-Coupled-Application. It allows you comp
 
 <p align="center">
   <br>Loosely-Coupled-Application<br>
-<img src="./docs/images/readme/media/image5.png" width="70"> <img src="./docs/images/readme/media/image4.jpeg" Width="200">
+<img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/readme/media/image5.png" width="70"> <img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/readme/media/image4.jpeg" Width="200">
 </p>
 
 **Clean Architecture Separates**
@@ -132,7 +132,7 @@ Clean Architecture is the key to Loosely-Coupled-Application. It allows you comp
 
 <p align="center">
   <br>Clean Architecture Circle Diagram from Uncle bob book<br>
-<img src="./docs/images/readme/media/image6.jpeg" width="600"> 
+<img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/readme/media/image6.jpeg" width="600"> 
 </p>
 
 ### Benefits
@@ -158,17 +158,17 @@ ModernArchitectureShop architecture
 -----------------------------------
 
 <p align="center">
-  <img src="./docs/images/readme/media/image1.png" width="600">
+  <img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/readme/media/image1.png" width="600">
 </p>
 
 <p align="center">
   <br>Architecture Overview<br>
-<img src="./docs/images/readme/media/image7.png" width="600">
+<img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/readme/media/image7.png" width="600">
 </p>
 
 Each domain service divided into four parts:
 
-![](./docs/images/readme/media/image8.png)
+![](https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/readme/media/image8.png)
 
 .Domain</br>
 It contains only the POCOs and the related domain events.
@@ -224,7 +224,7 @@ The MediatR design pattern is used to reduce the dependencies between objects. 
 
 As shown below, the GetProductsHanlder called from the mediator.
 
-![](./docs/images/readme/media/image9.png)
+![](https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/readme/media/image9.png)
 
 ```cs
 public async Task<GetProductsCommandResponse>
@@ -356,8 +356,8 @@ ModernArchitectureShop is a modern light microservices application. We have seen
 
 ***Tye Dashboard***
 
-<img src="./docs/images/readme/media/image10.png" width="600">
+<img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/readme/media/image10.png" width="600">
 
 Zipkin
 
-<img src="./docs/images/readme/media/image11.png" width="600">
+<img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/readme/media/image11.png" width="600">
