@@ -32,7 +32,7 @@ In this version, I have done more clean architecture and clean code stuff:
 
 In the example below, you can see that the Store application contains the business logic abstraction.
 
-<img src="./docs/images/Modern-Architecture-Shop-Autoscaler/Persistence_Abstraction_Store.JPG" width="300">
+<img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/Modern-Architecture-Shop-Autoscaler/Persistence_Abstraction_Store.JPG" width="300">
 
 The framework's references moved to the infrastructure assembly. If you remember in, pervious article, our main goal was to make the infrastructure depending on the application.
  
