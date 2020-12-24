@@ -12,7 +12,7 @@ Open Invitation: Any developer is welcome to join our team! Just send me a reque
  
 The implemented application architect is still based on the classic Microservices architectural style; we have a collection of DDD-services, which are working together to build the system.  
  
-<img src="./docs/images/Modern-Architecture-Shop-Autoscaler/CA_Diagram.png" width="600">
+<img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/Modern-Architecture-Shop-Autoscaler/CA_Diagram.png" width="600">
  
 The diagram above is created with Draw.io. Draw.io is a free online diagram software.  
  
