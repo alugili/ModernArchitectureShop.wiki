@@ -6,9 +6,9 @@ Open Invitation: Any developer is welcome to join our team! Just send me a reque
  
 **The application UI**  
 
-<img src="./docs/images/Modern-Architecture-Shop-Autoscaler/ShopMainWindow.JPG" width="600">
-<img src="./docs/images/Modern-Architecture-Shop-Autoscaler/Products.JPG" width="600">
-<img src="./docs/images/Modern-Architecture-Shop-Autoscaler/Basket.JPG" width="600">
+<img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/Modern-Architecture-Shop-Autoscaler/ShopMainWindow.JPG" width="600">
+<img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/Modern-Architecture-Shop-Autoscaler/Products.JPG" width="600">
+<img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/Modern-Architecture-Shop-Autoscaler/Basket.JPG" width="600">
  
 The implemented application architect is still based on the classic Microservices architectural style; we have a collection of DDD-services, which are working together to build the system.  
  
@@ -60,7 +60,7 @@ The event is fired when the payment fails. This event is used to remove the fail
  
 **ModernArchitectureShop.ShopUI**  
 
-<img src="./docs/images/Modern-Architecture-Shop-Autoscaler/ShopUI.JPG" width="300">
+<img src="https://github.com/alugili/ModernArchitectureShop/blob/master/docs/images/Modern-Architecture-Shop-Autoscaler/ShopUI.JPG" width="300">
  
 As you see in the image above, I have selected ProductsService and ProductsDaprClient, these two classes are equivalent, both are calling the Store API, but they are using two different approaches, the Product API is using HTTPClient to call the Store API and the other one is using DaprCilent.  
 
